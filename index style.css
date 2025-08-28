@@ -295,7 +295,7 @@
     /* Scroll Button */
     .scroll-btn {
         position: absolute;
-        bottom: 50px;
+        bottom: 40px;
         left: 50%;
         transform: translateX(-50%);
         cursor: pointer;
@@ -585,7 +585,6 @@
     .project-card:hover {
         animation: cyberGlow 0.3s ease forwards;
     }
-
     @keyframes cyberGlow {
         0% { box-shadow: 0 0 5px rgba(0, 255, 255, 0.5); }
         100% { box-shadow: 0 0 20px rgba(0, 255, 255, 0.8), inset 0 0 20px rgba(0, 255, 255, 0.1); }
@@ -619,9 +618,11 @@
         transition: all 0.3s ease;
         cursor: pointer;
         font-weight: 400;
-        font-size: 0.8rem;
+        font-size: 10px;
         letter-spacing: 1px;
         text-transform: uppercase;
+        flex-direction: column;
+        gap:10px;
     }
 
     .skill-node::before {
@@ -725,7 +726,107 @@
         width: 300px;
         height: 300px;
     }
+    /* live-project */
+    .projects-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 1.5rem;
+    box-shadow: 0 0 20px var( --secondary);
+    margin-bottom: 20px;
+}
+.testimonial-card {
+      background: var(--bg-glass);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+       
+      padding: 30px 25px;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      margin: 0 15px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.3);
 
+    }
+
+    /* Active card animation */
+    .slick-active .testimonial-card {
+      opacity: 1;
+
+    }
+    .testimonial-slider{
+        overflow: hidden;
+    }
+    ul.slick-dots {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+ul.slick-dots button {
+    display: none;
+   
+}
+    .testimonial-card p {
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      position: relative;
+      padding-left: 25px;
+    }
+    ul.slick-dots li{
+        margin-left: 28px;
+        margin-top: 40px;
+
+    }
+   ul.slick-dots li::marker {
+    font-size: 40px;
+    color: var(--secondary);
+}
+ul.slick-dots li.slick-active::marker{
+    font-size: 40px;
+    color: var(--primary);
+}
+    /* Stylish quote icon */
+    
+
+    .testimonial-card h4 {
+      margin-top: 20px;
+      font-weight: 600;
+      color: var(--primary);
+      font-size: 1rem;
+      text-align: right;
+    }
+
+    /* Hover effect */
+    .testimonial-card:hover {
+   
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    }
+
+    /* Slick dots customization */
+    .slick-dots li button:before {
+      font-size: 12px;
+      color: #888;
+    }
+    .slick-dots li.slick-active button:before {
+      color: #007bff;
+      font-size: 14px;
+    }
+
+    /* Equal height fix */
+    .testimonial-slider .slick-track {
+      display: flex !important;
+    }
+    .testimonial-slider .slick-slide {
+      height: inherit !important;
+      display: flex !important;
+      
+    }
     /* Footer */
     footer {
         background: rgba(10, 10, 10, 0.95);
@@ -770,9 +871,9 @@
     }
 
     .footer-section a:hover {
-        color: var(--primary);
+        color: var(--secondary);
         transform: translateX(5px);
-        display: inline-block;
+        
     }
 
     .social-links {
@@ -948,7 +1049,7 @@
         }
 
         .scroll-btn {
-            bottom: 30px;
+            bottom: -10px;
         }
 
         .scroll-btn svg {
@@ -1024,7 +1125,7 @@
         .skill-node {
             width: 100px;
             height: 100px;
-            font-size: 0.7rem;
+            font-size: 9px;
         }
 
         .section-title {

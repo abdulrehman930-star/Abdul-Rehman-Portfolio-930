@@ -1,241 +1,389 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdul Rehman Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Exo+2:wght@300;400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
-    <link href="index style.css" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Rehman Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Exo+2:wght@300;400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
+<link href="index style.css" rel="stylesheet">
 </head>
 <body>
-    <canvas id="neural-bg"></canvas>
+<canvas id="neural-bg"></canvas>
 
-    <nav id="navbar">
-        <div class="nav-container">
-            <a href="#home" class="logo-container">
-                <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <!-- Neural Network Logo -->
-                    <circle cx="50" cy="20" r="8" fill="none" stroke="#00ffff" stroke-width="2"/>
-                    <circle cx="25" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
-                    <circle cx="75" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
-                    <circle cx="50" cy="80" r="8" fill="none" stroke="#ffff00" stroke-width="2"/>
-                    
-                    <!-- Connections -->
-                    <line x1="50" y1="28" x2="25" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
-                    <line x1="50" y1="28" x2="75" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
-                    <line x1="25" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
-                    <line x1="75" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
-                    
-                    <!-- Center node -->
-                    <circle cx="50" cy="50" r="5" fill="#00ffff"/>
-                    <line x1="50" y1="28" x2="50" y2="45" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
-                    <line x1="50" y1="55" x2="50" y2="72" stroke="#ffff00" stroke-width="1" opacity="0.6"/>
-                    <line x1="33" y1="50" x2="45" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
-                    <line x1="55" y1="50" x2="67" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
-                </svg>
-                <span class="logo-text">Abdul Rehman</span>
-            </a>
-            
-            <div class="mobile-menu-toggle" id="mobile-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            
-            <div class="nav-menu" id="nav-menu">
-                <ul>
-                    <li><a href="#home">HOME</a></li>
-                    <li><a href="#about">ABOUT</a></li>
-                    <li><a href="#projects">PROJECTS</a></li>
-                    <li><a href="#skills">SKILLS</a></li>
-                    <li><a href="#contact">CONTACT</a></li>
-                    <li><a href="Abdulrehman CV.pdf" target="_blank" class="neural-btn-cv">View CV</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="glitch" data-text="Abdul Rehman">Abdul Rehman</h1>
-            <p class="subtitle">Frontend developer & Hubspot CMS</p>
-        </div>
-        <a href="#about" class="scroll-btn">
-            <div class="scroll-btn-inner">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
-                </svg>
-            </div>
+<nav id="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo-container">
+            <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <!-- Neural Network Logo -->
+                <circle cx="50" cy="20" r="8" fill="none" stroke="#00ffff" stroke-width="2"/>
+                <circle cx="25" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
+                <circle cx="75" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
+                <circle cx="50" cy="80" r="8" fill="none" stroke="#ffff00" stroke-width="2"/>
+                
+                <!-- Connections -->
+                <line x1="50" y1="28" x2="25" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                <line x1="50" y1="28" x2="75" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                <line x1="25" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                <line x1="75" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                
+                <!-- Center node -->
+                <circle cx="50" cy="50" r="5" fill="#00ffff"/>
+                <line x1="50" y1="28" x2="50" y2="45" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                <line x1="50" y1="55" x2="50" y2="72" stroke="#ffff00" stroke-width="1" opacity="0.6"/>
+                <line x1="33" y1="50" x2="45" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                <line x1="55" y1="50" x2="67" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+            </svg>
+            <span class="logo-text">Abdul Rehman</span>
         </a>
-    </section>
-
-    <section id="about" class="fade-in">
-        <h2 class="section-title">ABOUT ME</h2>
-        <div class="about-container">
-            <div class="about-image">
-                <div class="profile-img-wrapper">
-                    <div class="profile-img">
-                        <span>AR</span>
-                    </div>
-                </div>
-            </div>
-            <div class="about-content">
-                <h3>My Approach – I focus on clean code, usability, and seamless user experiences.</h3>
-                <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">
-                   I’m Abdul Rehman, a Frontend Developer with over <span style="color: var(--accent);">2+ years</span> of experience in building responsive and user-friendly websites. Skilled in HTML, CSS, JavaScript, Bootstrap, jQuery, and HubSpot CMS, I specialize in creating clean, optimized, and visually appealing interfaces. My focus is always on delivering seamless digital experiences that work across all devices and browsers.
-                </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary);">
-                    I enjoy collaborating with teams to turn ideas into functional, pixel-perfect designs. With a passion for continuous learning, I’m currently exploring modern frameworks like React and Angular to build scalable and innovative applications. My goal is to combine creativity with technology to craft solutions that make a real impact.
-                </p>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <div class="stat-number">50+</div>
-                        <div class="stat-label">Projects</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">2+</div>
-                        <div class="stat-label">Years Exp</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">30+</div>
-                        <div class="stat-label">Clients</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="fade-in">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="projects-grid">
-            <div class="glass-card project-card">
-                <h3 style="color: var(--primary);">HUBSPOT CUSTOM MODULE</h3>
-                <p style="color: var(--text-secondary);">Developed reusable HubSpot CMS modules and styled email templates for multiple clients. Improved efficiency with scalable components.</p>
-                <h6 style="margin-top: 10px; color: var(--primary); font-size: 16px;">HubSpot CMS, HTML, CSS, jQuery</h6>
-            </div>
-            <div class="glass-card project-card">
-                <h3 style="color: var(--secondary);">CLIENT LANDING PAGE</h3>
-                <p style="color: var(--text-secondary);">Designed and developed a fully responsive landing page with cross-browser compatibility and pixel-perfect UI.</p>
-                <h6 style="margin-top: 10px; color: var(--secondary); font-size: 16px;">HTML5, CSS3, Bootstrap, JavaScript</h6>
-            </div>
-            <div class="glass-card project-card">
-                <h3 style="color: var(--accent);">WEBSIT</h3>
-                <p style="color: var(--text-secondary);">Created and maintained the company website with mobile responsiveness and modern layouts.</p>
-                <h6 style="margin-top: 10px; color: var(--accent); font-size: 16px;">HTML5, CSS3, Bootstrap, JavaScript</h6>
-            </div>
-            <div class="glass-card project-card">
-                <h3 style="color: var(--primary);">EMAIL TEMPLATE DESIGN</h3>
-                <p style="color: var(--text-secondary);">Built responsive and visually appealing email templates compatible across major clients and devices.</p>
-                <h6 style="margin-top: 10px; color: var(--primary); font-size: 16px;">HubSpot Email Design, HTML, Inline CSS,Table</h6>
-            </div>
-            <div class="glass-card project-card">
-                <h3 style="color: var(--secondary);">PORTFOLIO WEBSITE</h3>
-                <p style="color: var(--text-secondary);">Personal portfolio showcasing skills, projects, and experience with modern UI/UX practices.</p>
-                <h6 style="margin-top: 10px; color: var(--secondary); font-size: 16px;">HTML, CSS, JavaScript, Bootstrap</h6>
-            </div>
-            <div class="glass-card project-card">
-                <h3 style="color: var(--accent);">RESPONSIVE BLOG TEMPLATE</h3>
-                <p style="color: var(--text-secondary);">Developed a blog template with pagination and responsive design in HubSpot CMS.</p>
-                <h6 style="margin-top: 10px; color: var(--accent); font-size: 16px;">HTML5, CSS3,Hubspot, Bootstrap, JavaScript</h6>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="fade-in">
-        <h2 class="section-title">SKILLS</h2>
-        <div class="skills-container">
-            <div class="skill-node">
-                <span>HTML5</span>
-            </div>
-            <div class="skill-node">
-                <span>CSS3</span>
-            </div>
-            <div class="skill-node">
-                <span>JavaScript</span>
-            </div>
-            <div class="skill-node">
-                <span>Bootstrap</span>
-            </div>
-            <div class="skill-node">
-                <span>jQuery</span>
-            </div>
-            <div class="skill-node">
-                <span>HUBSPOT</span>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="fade-in">
-        <h2 class="section-title">CONTACT</h2>
-        <form class="contact-form glass-card">
-            <div class="form-group">
-                <input type="text" placeholder="Your Name" required>
-            </div>
-            <div class="form-group">
-                <input type="email" placeholder="Your Email" required>
-            </div>
-            <div class="form-group">
-                <textarea rows="5" placeholder="Your Message" required></textarea>
-            </div>
-            <button type="submit" class="neural-btn">SEND MESSAGE</button>
-        </form>
-    </section>
-
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Navigation</h3>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-            
-            <div class="footer-section">
-                <h3>Services</h3>
-                <ul>
-                    <li><a href="#">Web Design</a></li>
-                    <li><a href="#">UI/UX Development</a></li>
-                    <li><a href="#">Frontend Development</a></li>
-                    <li><a href="#">Consultation</a></li>
-                </ul>
-            </div>
-            
-            <div class="footer-section">
-                <h3>Connect</h3>
-                <p style="color: var(--text-secondary); margin-bottom: 10px;">
-                    Let's build something amazing together
-                </p>
-                <div class="social-links">
-                    <a href="#" aria-label="GitHub">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/>
-                        </svg>
-                    </a>
-                    <a href="#" aria-label="LinkedIn">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                        </svg>
-                    </a>
-                    <a href="#" aria-label="Twitter">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M23.954 4.569c-.885.389-1.83.654-2.825.775 1.014-.611 1.794-1.574 2.163-2.723-.951.555-2.005.959-3.127 1.184-.896-.959-2.173-1.559-3.591-1.559-2.717 0-4.92 2.203-4.92 4.917 0 .39.045.765.127 1.124C7.691 8.094 4.066 6.13 1.64 3.161c-.427.722-.666 1.561-.666 2.475 0 1.71.87 3.213 2.188 4.096-.807-.026-1.566-.248-2.228-.616v.061c0 2.385 1.693 4.374 3.946 4.827-.413.111-.849.171-1.296.171-.314 0-.615-.03-.916-.086.631 1.953 2.445 3.377 4.604 3.417-1.68 1.319-3.809 2.105-6.102 2.105-.39 0-.779-.023-1.17-.067 2.189 1.394 4.768 2.209 7.557 2.209 9.054 0 13.999-7.496 13.999-13.986 0-.209 0-.42-.015-.63.961-.689 1.8-1.56 2.46-2.548l-.047-.02z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
+        
+        <div class="mobile-menu-toggle" id="mobile-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
         </div>
         
-        <div class="footer-bottom">
-            <p>&copy; 2025  Portfolio. All rights reserved. Provided by <a href="#" rel="nofollow noopener">Abdul Rehman Portfolio</a></p>
+        <div class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+                
+            </ul>
         </div>
-    </footer>
-<script src="index scripts.js"></script>
+    </div>
+</nav>
 
+<section id="home" class="hero" class="fade-in">
+    <div class="hero-content">
+        <h1 class="glitch" data-text="Abdul Rehman">Abdul Rehman</h1>
+        <p class="subtitle" style="margin-bottom: 40px;">Frontend developer & Hubspot CMS</p>
+       <a href="Abdulrehman CV.pdf" style="text-decoration: none;" target="_blank" class="neural-btn-cv">View CV</a>
+    </div>
+    <a href="#about" class="scroll-btn">
+        <div class="scroll-btn-inner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+            </svg>
+        </div>
+    </a>
+</section>
+
+<section id="about" class="fade-in">
+    <h2 class="section-title">ABOUT ME</h2>
+    <div class="about-container">
+        <div class="about-image">
+            <div class="profile-img-wrapper">
+                <div class="profile-img">
+                    <span>AR</span>
+                </div>
+            </div>
+        </div>
+        <div class="about-content">
+            <h3>My Approach – I focus on clean & optimized code usability, and seamless user experiences.</h3>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">
+                I’m Abdul Rehman, a Frontend Developer with over <span style="color: var(--accent);">2+ years</span> of experience in building responsive and user-friendly websites. Skilled in HTML, CSS, JavaScript, Bootstrap, jQuery, and HubSpot CMS, I specialize in creating clean, optimized, and visually appealing interfaces. My focus is always on delivering seamless digital experiences that work across all devices and browsers.
+            </p>
+            <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary);">
+                I enjoy collaborating with teams to turn ideas into functional, pixel-perfect designs. With a passion for continuous learning, I’m currently exploring modern frameworks like React and Angular to build scalable and innovative applications. My goal is to combine creativity with technology to craft solutions that make a real impact.
+            </p>
+            <div class="about-stats">
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-card" >
+                    <div class="stat-number">2+</div>
+                    <div class="stat-label">Years Exp</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Clients</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="fade-in">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+        <div class="glass-card project-card">
+            <h3 style="color: var(--primary);">HUBSPOT CUSTOM MODULE</h3>
+            <p style="color: var(--text-secondary);">Developed reusable HubSpot CMS modules and styled email templates for multiple clients. Improved efficiency with scalable components.</p>
+            <h6 style="margin-top: 10px; color: var(--primary); font-size: 16px;">HubSpot CMS, HTML, CSS, jQuery</h6>
+        </div>
+        <div class="glass-card project-card">
+            <h3 style="color: var(--secondary);">CLIENT LANDING PAGE</h3>
+            <p style="color: var(--text-secondary);">Designed and developed a fully responsive landing page with cross-browser compatibility and pixel-perfect UI.</p>
+            <h6 style="margin-top: 10px; color: var(--secondary); font-size: 16px;">HTML5, CSS3, Bootstrap, JavaScript</h6>
+        </div>
+        <div class="glass-card project-card">
+            <h3 style="color: var(--accent);">WEBSITE</h3>
+            <p style="color: var(--text-secondary);">Created and maintained the company website with mobile responsiveness and modern layouts.</p>
+            <h6 style="margin-top: 10px; color: var(--accent); font-size: 16px;">HTML5, CSS3, Bootstrap, JavaScript</h6>
+        </div>
+        <div class="glass-card project-card">
+            <h3 style="color: var(--primary);">EMAIL TEMPLATE DESIGN</h3>
+            <p style="color: var(--text-secondary);">Built responsive and visually appealing email templates compatible across major clients and devices.</p>
+            <h6 style="margin-top: 10px; color: var(--primary); font-size: 16px;">HubSpot Email Design, HTML, Inline CSS,Table</h6>
+        </div>
+        <div class="glass-card project-card">
+            <h3 style="color: var(--secondary);">PORTFOLIO WEBSITE</h3>
+            <p style="color: var(--text-secondary);">Personal portfolio showcasing skills, projects, and experience with modern UI/UX practices.</p>
+            <h6 style="margin-top: 10px; color: var(--secondary); font-size: 16px;">HTML, CSS, JavaScript, Bootstrap</h6>
+        </div>
+        <div class="glass-card project-card">
+            <h3 style="color: var(--accent);">RESPONSIVE BLOG TEMPLATE</h3>
+            <p style="color: var(--text-secondary);">Developed a blog template with pagination and responsive design in HubSpot CMS.</p>
+            <h6 style="margin-top: 10px; color: var(--accent); font-size: 16px;">HTML5, CSS3,Hubspot, Bootstrap, JavaScript</h6>
+        </div>
+    </div>
+   
+</section>
+ <section id="testimonials" class="fade-in">
+    <h2 class="section-title">TESTIMONIALS</h2>
+    <div class="testimonial-slider">
+
+      <div class="testimonial-card">
+        <p>"I am a passionate Frontend Developer with strong expertise in HTML, CSS, and JavaScript. I always ensure pixel-perfect, responsive, and user-friendly designs."</p>
+        <h4>- Client Review</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"I am highly skilled in modern frameworks and libraries, bringing creativity and clean code to every project. My focus is always on delivering scalable and dynamic web solutions."</p>
+        <h4>- Client Review</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"I am committed to building intuitive user experiences with a strong emphasis on accessibility and performance optimization. My goal is to make every website stand out."</p>
+        <h4>- Client Review</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"I am a reliable and detail-oriented professional who values deadlines and quality. Every project I deliver reflects dedication, innovation, and excellence."</p>
+        <h4>- Client Review</h4>
+      </div>
+
+    </div>
+  </section>
+<section id="projects" class="fade-in">
+    <h2 class="section-title">Live Projects</h2>
+    <div class="projects-grid">
+        <div class="glass-card project-card projects-box ">
+            <img src="https://abdulrehman930-star.github.io/Abdul-Rehman-Portfolio/images/calculator.png" alt="" srcset="">
+            <h3 style="color: var(--primary);">Calculator</h3>
+            <p style="color: var(--text-secondary);margin-bottom: 20px;">A simple, responsive calculator built with HTML, CSS, and JavaScript. It performs basic arithmetic operations and showcases my skills in DOM manipulation and interactive UI design.</p>
+            <a href="https://calculator-js-project-18em.vercel.app/" target="_blank" style="text-decoration: none;" class="neural-btn-cv">View project</a>
+        </div>
+        <div class="glass-card project-card projects-box ">
+            <img src="https://abdulrehman930-star.github.io/Abdul-Rehman-Portfolio/images/password%20generator.jpg" alt="" srcset="">
+            <h3 style="color: var(--primary);">Password Genrator</h3>
+            <p style="color: var(--text-secondary);margin-bottom: 20px;">A secure and user-friendly password generator built with HTML, CSS, and JavaScript. It allows users to generate strong, random passwords with customizable options like length and character types.</p>
+            <a href="https://password-generator-ochre-seven.vercel.app/" target="_blank" style="text-decoration: none;" class="neural-btn-cv">View project</a>
+        </div>
+        <div class="glass-card project-card projects-box ">
+            <img src="https://abdulrehman930-star.github.io/Abdul-Rehman-Portfolio/images/todo%20list.jpg" alt="" srcset="">
+            <h3 style="color: var(--primary);">Todo List</h3>
+            <p style="color: var(--text-secondary);margin-bottom: 20px;">A simple and interactive to-do list built with HTML, CSS, and JavaScript. It helps users add, delete, and manage tasks efficiently, showcasing my skills in DOM manipulation and local storage.</p>
+            <a href="https://todo-lists-inky.vercel.app/" target="_blank" style="text-decoration: none;" class="neural-btn-cv">View project</a>
+        </div>
+        <div class="glass-card project-card projects-box ">
+            <img src="https://abdulrehman930-star.github.io/Abdul-Rehman-Portfolio/images/text%20to%20speech%20converter.jpg" alt="" srcset="">
+            <h3 style="color: var(--primary);">Text to speech converter</h3>
+            <p style="color: var(--text-secondary);margin-bottom: 20px;">A web app built with JavaScript that converts written text into spoken words using the Web Speech API. It offers an easy way to listen to any text input, demonstrating my skills in API integration and user interaction.</p>
+            <a href="https://text-to-speech-converter-aotw.vercel.app/" target="_blank" style="text-decoration: none;" class="neural-btn-cv">View project</a>
+        </div>
+        <div class="glass-card project-card projects-box ">
+            <img src="https://abdulrehman930-star.github.io/Abdul-Rehman-Portfolio/images/img.jpg" alt="" srcset="">
+            <h3 style="color: var(--primary);">Securinc Enterprises</h3>
+            <p style="color: var(--text-secondary);margin-bottom: 20px;">A responsive and visually appealing website built using HTML and CSS, replicating the design and layout of the original Securine site. This project demonstrates my skills in frontend development, responsive design, and pixel-perfect UI implementation.</p>
+            <a href="https://final-project-html-and-css.vercel.app/" target="_blank" style="text-decoration: none;" class="neural-btn-cv">View project</a>
+        </div>
+        <div class="glass-card project-card projects-box ">
+            <img src="https://abdulrehman930-star.github.io/Abdul-Rehman-Portfolio/images/GitHub__headpic.jpg" alt="" srcset="">
+            <h3 style="color: var(--primary);">GitHub user info card</h3>
+            <p style="color: var(--text-secondary);margin-bottom: 20px;">A sleek web app that fetches GitHub user profiles using the GitHub API. Built with HTML, CSS, Bootstrap, and JavaScript.</p>
+            <a href="https://git-hub-user-card.vercel.app/" target="_blank" style="text-decoration: none;" class="neural-btn-cv">View project</a>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="fade-in">
+    <h2 class="section-title">SKILLS</h2>
+    <div class="skills-container">
+        <div class="skill-node">
+            <a href="#" aria-label="HTML5" title="HTML5">
+                <svg width="30" height="30" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#E44D26" d="M19 3l9 100 36 10 36-10 9-100H19z"/>
+                    <path fill="#F16529" d="M64 117l29-8 8-92H64v100z"/>
+                    <path fill="#EBEBEB" d="M64 66H45l-1-12h20V42H32l3 34h29V66zM64 91l-16-4-1-11H35l2 23 27 7V91z"/>
+                    <path fill="#fff" d="M64 66v12h17l-2 21-15 4v13l27-7 4-43H64zM64 42v12h31l1-12H64z"/>
+                </svg>
+            </a>
+            <span>HTML5</span>
+        </div>
+        <div class="skill-node">
+            <a href="#" aria-label="CSS3" title="CSS3">
+                <svg width="30" height="30" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+                    <path fill="#1572B6" d="M19 3l9 100 36 10 36-10 9-100H19z"/>
+                    <path fill="#33A0DB" d="M64 117l29-8 8-92H64v100z"/>
+                    <path fill="#fff" d="M64 66H45l-1-12h20V42H32l3 34h29V66zM64 91l-16-4-1-11H35l2 23 27 7V91z"/>
+                    <path fill="#EBF6FB" d="M64 66v12h17l-2 21-15 4v13l27-7 4-43H64zM64 42v12h31l1-12H64z"/>
+                </svg>
+            </a>
+            <span>CSS3</span>
+        </div>
+        <div class="skill-node">
+            <a href="#" aria-label="JavaScript" title="JavaScript" target="_blank" rel="noopener noreferrer">
+                <svg width="30" height="30" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+                    <title>JavaScript</title>
+                    <rect width="128" height="128" rx="12" fill="#F7DF1E"/>
+                    <text x="50%" y="66%" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="70" fill="#232323">JS</text>
+                </svg>
+            </a>
+        <span>JavaScript</span>
+        </div>
+        <div class="skill-node">
+            <a href="https://getbootstrap.com" aria-label="Bootstrap" title="Bootstrap" target="_blank" rel="noopener noreferrer" style="display:inline-block;">
+                <svg width="30" height="30" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+                    <rect width="128" height="128" rx="20" fill="#7952b3"/>
+                    <text x="50%" y="62%" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="78" fill="#ffffff">B</text>
+                </svg>
+            </a>
+            <span>Bootstrap</span>
+        </div>
+        <div class="skill-node">
+            <a href="https://jquery.com" aria-label="jQuery" title="jQuery" target="_blank" rel="noopener noreferrer" style="display:inline-block;">
+                <svg width="30" height="30" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+                    <path fill="#0868AC" d="M119.2 157.8c-13.2 0-25.8-2.6-37.4-7.7-11.6-5-21.8-12.4-30.6-22.2-19.2-21.6-26-51.3-18.4-79.7C39.8 23.7 64.6 0 93.8 0c13.2 0 25.8 2.6 37.4 7.7 11.6 5 21.8 12.4 30.6 22.2 19.2 21.6 26 51.3 18.4 79.7-6.9 24.5-26.5 42.2-50.9 48.2-3.3.8-6.6 1.2-10.1 1.2zM225.8 242.3c-13.2 0-25.8-2.6-37.4-7.7-11.6-5-21.8-12.4-30.6-22.2-19.2-21.6-26-51.3-18.4-79.7C146.4 108.2 171.2 84.5 200.4 84.5c13.2 0 25.8 2.6 37.4 7.7 11.6 5 21.8 12.4 30.6 22.2 19.2 21.6 26 51.3 18.4 79.7-6.9 24.5-26.5 42.2-50.9 48.2-3.3.8-6.6 1.2-10.1 1.2zM333.6 326.8c-13.2 0-25.8-2.6-37.4-7.7-11.6-5-21.8-12.4-30.6-22.2-19.2-21.6-26-51.3-18.4-79.7 8.6-30.2 33.4-53.9 62.6-53.9 13.2 0 25.8 2.6 37.4 7.7 11.6 5 21.8 12.4 30.6 22.2 19.2 21.6 26 51.3 18.4 79.7-6.9 24.5-26.5 42.2-50.9 48.2-3.3.8-6.6 1.2-10.1 1.2z"/>
+                </svg>
+            </a>
+        <span>jQuery</span>
+        </div>
+        <div class="skill-node">
+            <a href="https://app.hubspot.com" aria-label="HubSpot" title="HubSpot" target="_blank" rel="noopener noreferrer" style="display:inline-block;">
+                <svg width="30" height="30" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="false">
+                    <g fill="#FF7A59" stroke="none">
+                        <circle cx="32" cy="32" r="6"></circle>
+                        <circle cx="45" cy="18" r="4"></circle>
+                        <circle cx="50" cy="36" r="3.6"></circle>
+                        <circle cx="40" cy="48" r="3.6"></circle>
+                        <circle cx="24" cy="48" r="3.6"></circle>
+                        <circle cx="14" cy="36" r="3.6"></circle>
+                        <circle cx="19" cy="18" r="4"></circle>
+                        <path d="M36.2 26.2c3.6-1.9 6.6-5 8.1-8.9 0.5-1.2-0.5-2.4-1.7-2.1-3.8 1.1-7 3.8-8.9 7.4-0.6 1-0.1 2.3 0.6 2.6 0.5 0.2 1.1 0.3 1.9 0.9z"/>
+                        <path d="M44.5 30.8c1.8 2.5 2.1 5.6 1.1 8.5-0.4 1-0.1 2.2 1 2.4 1 .2 1.9-0.9 2.6-1.7 1.8-2 2.8-4.6 2.8-7.4 0-1.2-1.4-1.8-2.3-1.1-1.8 1.4-3.6 2-5.2 0.6-0.5-0.5-1.4-0.7-0.9 0.7z"/>
+                        <path d="M28 36c-1.8 2.8-4.6 5-7.9 6-1 .3-0.6 1.7 0.5 1.6 4.1-0.4 7.7-2.8 9.9-6.2 0.6-0.9 0.2-2-0.6-1.4z"/>
+                    </g>
+                </svg>
+            </a>
+            <span>HUBSPOT</span>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="fade-in">
+    <h2 class="section-title">CONTACT</h2>
+    <form class="contact-form glass-card">
+        <div class="form-group">
+            <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+            <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="neural-btn">SEND MESSAGE</button>
+    </form>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#">Web Design</a></li>
+                <li><a href="#">UI/UX Development</a></li>
+                <li><a href="#">Frontend Development</a></li>
+                <li><a href="#">Hubspot CMS</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Connect</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 10px;">
+                Let's build something amazing together
+            </p>
+            <div class="social-links">
+                <a href="https://github.com/abdulrehman930-star" aria-label="GitHub">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/abdul-rehman-b1b15b292/" aria-label="LinkedIn">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                </a>
+                <a href="https://x.com/AbdulRahma930" aria-label="Twitter">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M23.954 4.569c-.885.389-1.83.654-2.825.775 1.014-.611 1.794-1.574 2.163-2.723-.951.555-2.005.959-3.127 1.184-.896-.959-2.173-1.559-3.591-1.559-2.717 0-4.92 2.203-4.92 4.917 0 .39.045.765.127 1.124C7.691 8.094 4.066 6.13 1.64 3.161c-.427.722-.666 1.561-.666 2.475 0 1.71.87 3.213 2.188 4.096-.807-.026-1.566-.248-2.228-.616v.061c0 2.385 1.693 4.374 3.946 4.827-.413.111-.849.171-1.296.171-.314 0-.615-.03-.916-.086.631 1.953 2.445 3.377 4.604 3.417-1.68 1.319-3.809 2.105-6.102 2.105-.39 0-.779-.023-1.17-.067 2.189 1.394 4.768 2.209 7.557 2.209 9.054 0 13.999-7.496 13.999-13.986 0-.209 0-.42-.015-.63.961-.689 1.8-1.56 2.46-2.548l-.047-.02z"/>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/chw.dry.bdalrhmn.948771" aria-label="Facebook" title="Facebook"  rel="noopener noreferrer">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M22.675 0h-21.35C.596 0 0 .593 0 1.326v21.348C0 23.406.596 24 1.325 24h11.495v-9.294H9.691v-3.622h3.129V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.464.099 2.797.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.312h3.587l-.467 3.622h-3.12V24h6.116C23.404 24 24 23.406 24 22.674V1.326C24 .593 23.404 0 22.675 0z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2025  Portfolio. All rights reserved. Provided by <a href="https://abdulrehman930-star.github.io/Abdul-Rehman-Portfolio-930/" rel="nofollow noopener">Abdul Rehman Portfolio</a></p>
+    </div>
+</footer>
+<script src="index scripts.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+  <script>
+    $(document).ready(function(){
+      $('.testimonial-slider').slick({
+        dots: true,
+        arrows: false,
+        infinite: true,
+        autoplay: true,
+        autoplaySpeed: 3000,
+        slidesToShow: 2,
+        slidesToScroll: 1,
+        adaptiveHeight: false,
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: {
+              slidesToShow: 1
+            }
+          }
+        ]
+      });
+    });
+  </script>
 </body>
 </html>
